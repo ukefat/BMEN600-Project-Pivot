@@ -74,7 +74,3 @@ Full EEG analysis uses NumPy, SciPy, pandas, scikit-learn, joblib, requests, Mat
 The test cohort is small (18 people, only five FTD), reused across exploratory analyses, and not an independent clinical validation. Seed SDs and participant-bootstrap intervals quantify different uncertainties. EEG model causality refers to supplied offline-cleaned signals. Targets, temporal access and prediction difficulty differ between objectives; matched updates do not imply matched computation. See the scientific reports for scope-specific limitations.
 
 AI assistance was used for implementation, figures, documentation and analysis support. Recorded checks include paired controls, participant-disjoint splits, train-only scaling, leakage/access tests and saved-output audits. [Verification and outstanding checks](docs/SUBMISSION.md) distinguish executed checks from untested full reproduction; assistance does not replace author review of the submitted paper.
-
-## Submitted version
-
-No submission commit has been created by this preparation. After reviewing, committing and pushing the changes, obtain the full identifier with `git rev-parse HEAD` and put that SHA and its GitHub commit URL in the submission. Follow the [final submission checklist and rubric assessment](docs/SUBMISSION.md). The preparation base commit is recorded there for provenance and is **not** the final grading identifier.
